@@ -29,7 +29,7 @@ export default function Opening({ onEnter }) {
           Example: https://www.youtube.com/watch?v=ABC123  →  VIDEO_ID = ABC123
         */}
         <iframe
-          src="https://www.youtube-nocookie.com/embed/VPIj1z8BLHY?autoplay=1&mute=1&loop=1&playlist=VPIj1z8BLHY&controls=0&showinfo=0&rel=0&disablekb=1&playsinline=1&modestbranding=1"
+          src="https://www.youtube-nocookie.com/embed/7ll8pAAiT4w?autoplay=1&mute=1&loop=1&playlist=7ll8pAAiT4w&controls=0&showinfo=0&rel=0&disablekb=1&playsinline=1&modestbranding=1"
           title="Mall of America"
           allow="autoplay; encrypted-media; picture-in-picture"
           loading="lazy"
